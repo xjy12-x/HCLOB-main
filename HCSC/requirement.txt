@@ -4,7 +4,7 @@ torchvision==0.9.1+cu102
 numpy
 faiss-gpu
 matplotlib
-tensorboard==2.7.0
+tensorboard==2.22.0
 tensorboardX==2.4
 scikit-learn
 scipy
